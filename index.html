@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Hayato Web Design｜想いをカタチにする、上品で伝わるWebデザイン。業種を問わず全国からホームページ制作のご相談を承ります。">
+  <meta property="og:title" content="Hayato Web Design | 想いをカタチにする、上品で伝わるWebデザイン。">
+  <meta property="og:description" content="一人ひとりの想いに寄り添う、見やすく使いやすいホームページ制作。オンラインで全国対応。">
+  <meta property="og:type" content="website">
+  <title>Hayato Web Design｜想いをカタチにする、上品で伝わるWebデザイン。</title>
+  <style>
+    :root{--paper:#f7f3ec;--paper2:#eee6da;--ink:#38291f;--ink2:#5e4a3c;--brown:#8d654c;--bronze:#ad8968;--line:#dfd1c0;--white:#fffdfa;--muted:#776d63;--radius:20px;--serif:Georgia,"Yu Mincho","Hiragino Mincho ProN",serif;--sans:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:80px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.9;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b79a7c;outline-offset:3px}
+    button,input,select,textarea{font:inherit}button{cursor:pointer}img,svg{max-width:100%}
+    ::selection{background:#d9c4ac;color:#39291e}
+    .container{width:min(1160px,calc(100% - 48px));margin:0 auto}
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(247,243,236,.94);backdrop-filter:blur(15px);border-bottom:1px solid rgba(157,128,101,.18)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+    .brand-symbol{display:grid;place-items:center;width:43px;height:43px;border:1px solid var(--brown);border-radius:50%;font:600 19px/.9 var(--serif);letter-spacing:-.13em;padding-right:3px;position:relative}
+    .brand-symbol::before{content:"";position:absolute;inset:4px;border:1px solid rgba(141,101,76,.37);border-radius:50%}
+    .brand-text{display:flex;flex-direction:column;gap:1px}
+    .brand-text strong{font:600 16px/1.2 var(--serif);letter-spacing:.015em;white-space:nowrap}
+    .brand-text span{font:9px/1.2 var(--sans);letter-spacing:.26em;color:var(--brown)}
+    .nav{display:flex;align-items:center;gap:clamp(16px,2.25vw,32px)}
+    .nav a:not(.nav-cta){font-size:12px;letter-spacing:.05em;color:var(--ink2);transition:color .2s}
+    .nav a:hover{color:var(--brown)}
+    .nav-cta{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);padding:11px 17px;border-radius:2px;font-size:12px;background:var(--ink);color:white;white-space:nowrap;transition:background .2s}
+    .nav-cta:hover{background:var(--brown);border-color:var(--brown)}
+    .menu-toggle{display:none;border:1px solid var(--line);border-radius:4px;width:43px;height:43px;background:transparent;align-items:center;justify-content:center;color:var(--ink)}
+    .menu-toggle svg{width:20px;height:20px}
+    .hero{position:relative;overflow:hidden;min-height:675px;display:flex;align-items:center;padding:75px 0 86px}
+    .hero::before{content:"";position:absolute;top:-200px;right:-160px;height:740px;width:740px;border-radius:50%;background:radial-gradient(circle,rgba(217,196,170,.43),transparent 68%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1fr .94fr;align-items:center;gap:7%;position:relative}
+    .eyebrow{color:var(--brown);font:600 11px/1.4 var(--sans);letter-spacing:.23em;text-transform:uppercase;display:flex;align-items:center;gap:11px}
+    .eyebrow::before{content:"";display:block;width:31px;height:1px;background:var(--brown)}
+    h1,h2,h3,p{margin-top:0}
+    .hero h1{font-size:clamp(33px,3.85vw,57px);font-weight:500;line-height:1.52;letter-spacing:-.035em;margin:29px 0 26px;font-family:var(--serif)}
+    .hero h1 em{font-style:normal;color:var(--brown);white-space:nowrap}
+    .hero-copy{max-width:490px;color:var(--muted);font-size:14px;line-height:2.3;margin-bottom:30px}
+    .hero-actions{display:flex;gap:11px;flex-wrap:wrap;align-items:center}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:15px;border-radius:3px;padding:14px 24px;font-size:12px;font-weight:600;letter-spacing:.04em;transition:transform .2s,background .2s,color .2s;min-height:52px;border:1px solid var(--ink)}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-dark{background:var(--ink);color:white}.btn-dark:hover{background:var(--brown);border-color:var(--brown)}
+    .btn-outline{background:transparent;color:var(--ink)}.btn-outline:hover{background:var(--paper2)}
+    .arrow{font-size:17px;line-height:1}
+    .service-note{display:flex;align-items:center;gap:9px;margin-top:26px;color:var(--muted);font-size:12px}
+    .service-note .dot{width:7px;height:7px;border-radius:50%;background:#9a9477;box-shadow:0 0 0 4px rgba(154,148,119,.14)}
+    .hero-visual{position:relative;min-width:0;padding:28px 0 40px 24px}
+    .hero-visual::before{content:"";position:absolute;inset:9% 4% 1% 10%;border:1px solid var(--line);border-radius:200px 200px 6px 6px;transform:translate(18px,-14px)}
+    .visual-board{position:relative;background:#e2d4c3;border-radius:190px 190px 6px 6px;box-shadow:0 34px 70px rgba(73,48,31,.16);height:452px;overflow:hidden;isolation:isolate}
+    .visual-board::before{content:"";position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.42),transparent 46%),radial-gradient(ellipse at 23% 75%,#c3a58a 0 16%,transparent 16.2%),linear-gradient(115deg,#eadac7 0%,#c6aa90 58%,#ad8f74 100%);z-index:-1}
+    .visual-board::after{content:"";position:absolute;right:7%;bottom:0;height:330px;width:30%;border-left:1px solid rgba(79,55,39,.22);transform:skewX(-17deg)}
+    .visual-card{position:absolute;top:74px;left:12%;width:76%;height:265px;background:rgba(250,247,240,.94);border:7px solid #f8f5ef;box-shadow:0 17px 42px rgba(48,31,19,.2);transform:rotate(-5deg)}
+    .mock-top{height:27px;border-bottom:1px solid #e6dfd5;display:flex;align-items:center;gap:4px;padding:0 10px}
+    .mock-top i{height:5px;width:5px;border-radius:50%;background:#c3ac96}
+    .mock-top small{margin-left:auto;letter-spacing:.06em;color:#a78d74;font:8px var(--sans)}
+    .visual-card .mock-content{padding:17px 17px 9px;text-align:center}
+    .visual-card .mock-content small{font:8px var(--serif);letter-spacing:.2em;color:#90725a}
+    .visual-card .mock-content h3{font:500 28px/1.18 var(--serif);margin:12px 0 10px;color:#49352a}
+    .visual-card .mock-content p{font-size:8px;line-height:2;color:#978472;margin-bottom:13px}
+    .mock-line{width:59px;height:4px;background:#9b775f;margin:auto}
+    .mock-pattern{position:absolute;bottom:0;left:0;right:0;height:58px;background:linear-gradient(130deg,#c3a98e,#d4bea9 49%,#e5d5c3);display:flex;align-items:center;justify-content:center;gap:13px}
+    .mock-pattern span{display:block;border:1px solid rgba(255,255,255,.5);width:40px;height:36px;border-radius:40px 40px 3px 3px}
+    .visual-seal{position:absolute;bottom:33px;right:2%;width:112px;height:112px;background:var(--ink);color:#fbf4e8;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 13px 29px rgba(54,34,24,.23);border:5px solid rgba(246,230,209,.55)}
+    .visual-seal strong{font:500 36px var(--serif);letter-spacing:-.1em;padding-right:5px}.visual-seal small{font-size:8px;letter-spacing:.17em}
+    .hero-caption{position:absolute;top:33px;left:-3px;writing-mode:vertical-rl;letter-spacing:.24em;font-size:10px;color:var(--brown)}
+    .scroll-cue{display:flex;align-items:center;gap:13px;margin-top:54px;font:10px var(--sans);letter-spacing:.21em;color:var(--brown)}.scroll-cue::before{content:"";display:block;width:31px;height:1px;background:var(--brown)}
+    .values-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.18)}
+    .values-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:24px 0}
+    .value{display:flex;gap:17px;align-items:center;justify-content:center;border-right:1px solid var(--line)}.value:last-child{border-right:0}
+    .value b{font:400 29px/1 var(--serif);color:var(--brown)}.value span{font-size:12px;color:var(--ink2);letter-spacing:.06em}
+    .section{padding:103px 0}.section-white{background:#fffaf4}.section-soft{background:var(--paper2)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:46px}
+    .section-kicker{color:var(--brown);font:11px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase;margin-bottom:15px}
+    .section h2{font:500 clamp(29px,3.1vw,43px)/1.5 var(--serif);letter-spacing:-.035em;margin:0}
+    .section-intro{font-size:13px;color:var(--muted);max-width:370px;line-height:2.05;margin:0}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service-card{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:34px 30px 35px;transition:transform .25s,box-shadow .25s;min-height:263px}
+    .service-card:hover{transform:translateY(-5px);box-shadow:0 15px 30px rgba(69,45,28,.07)}
+    .service-icon{display:flex;width:54px;height:54px;align-items:center;justify-content:center;border-radius:50%;background:#f1e8dc;margin-bottom:25px;color:var(--brown)}.service-icon svg{width:27px;height:27px}
+    .service-card h3{font:500 18px/1.6 var(--serif);margin-bottom:12px}.service-card p{font-size:12px;color:var(--muted);line-height:2.1;margin:0}
+    .works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+    .work-card{min-width:0;overflow:hidden;background:#fffdf8;border:1px solid var(--line);border-radius:4px;transition:box-shadow .25s,transform .25s}
+    .work-card:hover{box-shadow:0 22px 40px rgba(69,45,28,.1);transform:translateY(-4px)}
+    .work-art{height:240px;padding:23px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .work-art::after{content:"";position:absolute;inset:auto -20px -90px auto;width:240px;height:240px;background:rgba(255,255,255,.13);border-radius:50%}
+    .art-cafe{background:linear-gradient(130deg,#9c8b71,#d1bc96)}.art-salon{background:linear-gradient(135deg,#bda6a0,#e9d9d0)}.art-school{background:linear-gradient(135deg,#8ca4a6,#d7ded9)}
+    .mini-site{width:100%;max-width:290px;height:177px;background:#faf7f1;box-shadow:0 17px 34px rgba(45,32,24,.22);position:relative;z-index:1;transform:rotate(-2deg);overflow:hidden}
+    .art-salon .mini-site{transform:rotate(2deg)}.art-school .mini-site{transform:rotate(-1deg)}
+    .mini-bar{height:24px;display:flex;align-items:center;justify-content:space-between;padding:0 13px;background:#faf7f1;color:#5e564c;font:700 8px var(--serif)}
+    .mini-bar span{font:6px var(--sans);letter-spacing:.12em}
+    .mini-hero{height:119px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px}
+    .art-cafe .mini-hero{background:linear-gradient(125deg,rgba(53,47,34,.6),rgba(85,65,47,.4)),linear-gradient(140deg,#6b7960,#b7a486);color:white}
+    .art-salon .mini-hero{background:linear-gradient(135deg,#e0c9bc,#f5e6de);color:#705656}
+    .art-school .mini-hero{background:linear-gradient(135deg,#22637f,#68a6b3);color:white}
+    .mini-hero b{font:500 23px var(--serif)}.mini-hero span{font:8px var(--sans);margin-top:9px;letter-spacing:.05em}
+    .mini-bottom{height:34px;display:flex;align-items:center;justify-content:space-evenly}.mini-bottom i{width:44px;height:3px;background:#e8e1d9}
+    .work-meta{padding:24px 25px 25px}.work-type{font:10px var(--sans);letter-spacing:.16em;color:var(--brown)}
+    .work-meta h3{font:500 22px/1.35 var(--serif);margin:9px 0}.work-meta p{font-size:12px;line-height:2;color:var(--muted);min-height:70px;margin-bottom:19px}
+    .work-footer{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;align-items:center}
+    .work-footer small{font-size:10px;color:#8e7965}.work-footer a{font-size:12px;color:var(--brown);font-weight:600;border-bottom:1px solid currentColor;padding-bottom:2px}
+    .about-layout{display:grid;grid-template-columns:.79fr 1.21fr;gap:11%;align-items:center}
+    .about-emblem{aspect-ratio:1;max-width:350px;margin:auto;background:#eadfce;display:flex;align-items:center;justify-content:center;position:relative;border-radius:50%;box-shadow:inset 0 0 0 1px #d1baa1}
+    .about-emblem::before{content:"";position:absolute;inset:18px;border:1px solid #b69377;border-radius:50%}
+    .about-emblem::after{content:"DESIGN WITH THOUGHT · MADE WITH CARE ·";position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;padding-bottom:31px;font:9px var(--sans);letter-spacing:.15em;color:#99795e;pointer-events:none}
+    .about-emblem strong{font:400 clamp(85px,10vw,140px)/1 var(--serif);letter-spacing:-.18em;padding-right:25px;color:#624634}
+    .about-text .section-kicker{margin-bottom:17px}
+    .about-text h2{margin-bottom:22px}.about-text p{font-size:13px;line-height:2.4;color:var(--muted);margin-bottom:18px}
+    .about-points{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
+    .pill{border:1px solid #cab6a1;border-radius:50px;padding:7px 13px;font-size:11px;color:#6e5542;background:rgba(255,255,255,.37)}
+    .flow-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);background:#fffaf5}
+    .flow-step{padding:28px 25px 34px;border-right:1px solid var(--line)}.flow-step:last-child{border-right:0}
+    .step-number{font:32px/1 var(--serif);color:#bb9d83;margin-bottom:23px}.flow-step h3{font-size:15px;margin:0 0 10px;letter-spacing:.06em}.flow-step p{color:var(--muted);font-size:12px;line-height:2;margin:0}
+    .pricing-banner{background:#3b2d23;color:#fff9f0;padding:53px 62px;display:flex;align-items:center;justify-content:space-between;gap:30px;border-radius:4px;margin-top:30px}
+    .pricing-banner h3{font:500 27px/1.45 var(--serif);margin:5px 0 9px}.pricing-banner p{font-size:12px;line-height:2;color:#d5c6b7;margin:0}.pricing-banner .btn{background:#f2e3d0;color:#3c2a1c;border-color:#f2e3d0;white-space:nowrap}
+    .contact-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:8%;align-items:start}
+    .contact-copy p{font-size:13px;color:var(--muted);line-height:2.2;max-width:330px;margin-top:19px}
+    .contact-capsule{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid #d8c6b2;font-size:11px;margin-top:18px;color:var(--brown)}
+    .contact-form{border:1px solid var(--line);background:var(--white);padding:36px 40px;border-radius:4px;box-shadow:0 12px 35px rgba(70,46,32,.04)}
+    .form-head{margin-bottom:24px}.form-head h3{font:500 21px var(--serif);margin-bottom:4px}.form-head p{font-size:12px;color:var(--muted);margin:0}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{margin-bottom:17px}.field.full{grid-column:1/-1}
+    .field label{display:block;margin-bottom:8px;font-size:12px;font-weight:600;color:var(--ink2)}.field label span{font-size:10px;font-weight:400;color:var(--brown);margin-left:5px}
+    .field input,.field select,.field textarea{display:block;width:100%;border:1px solid #d9cabe;border-radius:2px;background:#fffefa;color:var(--ink);padding:12px 13px;line-height:1.6;font-size:13px;min-height:47px}
+    .field textarea{min-height:150px;resize:vertical}.field ::placeholder{color:#a49a90}.field select{appearance:auto}
+    .form-check{display:flex;align-items:flex-start;gap:10px;margin:1px 0 22px;color:var(--muted);font-size:11px;line-height:1.9}.form-check input{width:15px;height:15px;flex-shrink:0;margin-top:4px;accent-color:var(--brown)}
+    .submit-button{width:100%;border:1px solid #ae9b8b;background:#cab7a4;color:#fff;padding:15px 16px;font-size:12px;letter-spacing:.12em;border-radius:2px;cursor:not-allowed}
+    .submit-button:not(:disabled){background:var(--ink);border-color:var(--ink);cursor:pointer}.submit-button:not(:disabled):hover{background:var(--brown)}
+    .form-status{margin:11px 0 0;min-height:1.7em;font-size:11px;color:var(--muted)}
+    .form-notice{margin:16px 0 0;padding:11px 14px;background:#f5ede2;border-left:2px solid #aa8665;color:#79644f;font-size:11px;line-height:1.9}
+    .site-footer{background:#33271f;color:#f2e8d9;padding:55px 0 25px}
+    .footer-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:40px;border-bottom:1px solid rgba(242,232,217,.2)}
+    .footer-brand{font:500 24px/1.4 var(--serif)}.footer-brand span{display:block;font:10px var(--sans);color:#c8b8a5;margin-top:8px;letter-spacing:.12em}
+    .footer-nav{display:flex;flex-wrap:wrap;gap:22px;font-size:11px;color:#ddcbb8}.footer-nav a:hover{text-decoration:underline}
+    .footer-bottom{display:flex;justify-content:space-between;gap:16px;padding-top:25px;font-size:10px;color:#bca998}
+    .back-to-top{color:#d8bfa6}
+    @media(max-width:1050px){.nav{gap:15px}.nav a:not(.nav-cta){font-size:11px}.hero-grid{gap:3%}.hero h1{font-size:clamp(32px,4.2vw,48px)}.hero-visual{padding-left:14px}.visual-board{height:400px}.section{padding:86px 0}.about-layout{gap:6%}}
+    @media(max-width:800px){.header-inner{min-height:72px}.menu-toggle{display:flex}.nav{display:none;position:absolute;top:72px;left:0;right:0;background:#f7f3ec;border-bottom:1px solid var(--line);box-shadow:0 12px 17px rgba(49,30,20,.07);padding:20px 24px 24px;flex-direction:column;align-items:stretch;gap:15px}.nav[data-open="true"]{display:flex}.nav a:not(.nav-cta){font-size:13px}.nav-cta{justify-content:center}.hero{padding:65px 0 70px}.hero-grid{grid-template-columns:1fr;gap:30px}.hero h1{font-size:clamp(35px,7vw,50px)}.hero-copy{max-width:600px}.hero-visual{width:min(440px,100%);margin:0 auto;padding:15px 15px 20px}.visual-board{height:365px}.visual-card{top:52px}.hero-caption{display:none}.scroll-cue{margin-top:23px}.works-grid{grid-template-columns:repeat(2,1fr)}.services-grid{grid-template-columns:repeat(2,1fr)}.about-layout{grid-template-columns:1fr;gap:45px}.about-emblem{max-width:280px}.flow-grid{grid-template-columns:repeat(2,1fr)}.flow-step:nth-child(2){border-right:0}.flow-step:nth-child(-n+2){border-bottom:1px solid var(--line)}.contact-layout{grid-template-columns:1fr;gap:26px}.contact-copy p{max-width:none}.pricing-banner{padding:35px;flex-direction:column;align-items:flex-start}}
+    @media(max-width:570px){.container{width:min(100% - 34px,1160px)}.brand-text strong{font-size:14px}.brand-symbol{width:39px;height:39px;font-size:17px}.hero{padding:54px 0 46px;min-height:0}.hero h1{font-size:clamp(29px,8vw,40px);line-height:1.55;margin:23px 0 17px}.hero h1 em{white-space:normal}.hero-copy{font-size:12px;line-height:2.1}.hero-actions .btn{padding:12px 15px;font-size:11px;min-height:47px}.hero-visual{width:min(330px,100%)}.visual-board{height:330px}.visual-card{top:48px;height:232px}.visual-card .mock-content h3{font-size:24px}.visual-seal{width:93px;height:93px;right:0;bottom:22px}.visual-seal strong{font-size:30px}.values-inner{padding:15px 0}.value{flex-direction:column;gap:6px;text-align:center;padding:0 3px}.value b{font-size:23px}.value span{font-size:9px}.section{padding:66px 0}.section-head{display:block;margin-bottom:29px}.section h2{font-size:30px}.section-intro{margin-top:15px;font-size:12px}.services-grid,.works-grid{grid-template-columns:1fr}.service-card{min-height:0;padding:28px}.work-art{height:223px}.work-meta p{min-height:0}.about-emblem{max-width:260px}.flow-grid{grid-template-columns:1fr}.flow-step{border-right:0;border-bottom:1px solid var(--line);padding:22px 26px}.flow-step:last-child{border-bottom:0}.flow-step:nth-child(2){border-bottom:1px solid var(--line)}.step-number{margin-bottom:10px}.pricing-banner{padding:27px 25px}.pricing-banner h3{font-size:25px}.contact-form{padding:26px 20px}.form-grid{grid-template-columns:1fr;gap:0}.footer-top,.footer-bottom{display:block}.footer-nav{margin-top:25px;gap:11px 17px}.footer-bottom .back-to-top{display:inline-block;margin-top:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Hayato Web Design トップへ">
+        <span class="brand-symbol" aria-hidden="true">HW</span>
+        <span class="brand-text"><strong>Hayato Web Design</strong><span>WEBSITE DESIGN STUDIO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+      <nav id="site-nav" class="nav" aria-label="メインメニュー" data-open="false">
+        <a href="#services">サービス</a><a href="#works">制作サンプル</a><a href="#about">私について</a><a href="#flow">制作の流れ</a><a href="#contact" class="nav-cta">お問い合わせ <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-label="ホーム">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="eyebrow">DESIGN WITH HEART</div>
+          <h1>想いをカタチにする、<br><em>上品で伝わる</em><br>Webデザイン。</h1>
+          <p class="hero-copy">お店やサービスの魅力を、もっと多くの人へ。<br>見た目の美しさだけでなく、わかりやすさと使いやすさも大切に。一人ひとりの想いに寄り添い、丁寧にホームページを制作します。</p>
+          <div class="hero-actions"><a class="btn btn-dark" href="#works">制作サンプルを見る <span class="arrow" aria-hidden="true">↗</span></a><a class="btn btn-outline" href="#contact">制作について相談する <span class="arrow" aria-hidden="true">→</span></a></div>
+          <div class="service-note"><span class="dot" aria-hidden="true"></span>オンラインで全国対応 · お見積もりはご相談ください</div>
+          <div class="scroll-cue">SCROLL TO EXPLORE</div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <span class="hero-caption">HAYATO WEB DESIGN — EST. 2026</span>
+          <div class="visual-board"><div class="visual-card"><div class="mock-top"><i></i><i></i><i></i><small>your brand, beautifully told.</small></div><div class="mock-content"><small>MADE WITH CARE</small><h3>Thoughtful<br>Design.</h3><p>魅力が自然と伝わる、<br>心地よいWebサイトへ。</p><div class="mock-line"></div></div><div class="mock-pattern"><span></span><span></span><span></span></div></div></div>
+          <div class="visual-seal"><small>DESIGN</small><strong>HW</strong><small>STUDIO</small></div>
+        </div>
+      </div>
+    </section>
+    <div class="values-strip" aria-label="大切にしていること"><div class="container values-inner"><div class="value"><b>01.</b><span>丁寧なヒアリング</span></div><div class="value"><b>02.</b><span>伝わるデザイン</span></div><div class="value"><b>03.</b><span>スマホでも見やすく</span></div></div></div>
+    <section class="section section-white" id="services">
+      <div class="container">
+        <div class="section-head"><div><div class="section-kicker">OUR SERVICES</div><h2>あなたらしさが伝わる、<br>Webサイトづくり。</h2></div><p class="section-intro">業種を問わず、個人のお店から教室・事業の紹介まで。目的やご希望に合わせて、シンプルでわかりやすいサイトを考えます。</p></div>
+        <div class="services-grid">
+          <article class="service-card"><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="14" rx="1.5"/><path d="M2.5 8.5h19M8 21h8M12 18v3"/></svg></div><h3>ホームページ制作</h3><p>店舗・事業・教室など、サービスの魅力が伝わる紹介サイトを制作します。初めてのご依頼もお気軽にどうぞ。</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10.5 18.5h3M10 4.5h4"/></svg></div><h3>スマートフォン対応</h3><p>パソコンでもスマートフォンでも、文字や情報が見やすいレイアウトを心がけて制作します。</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V6a2 2 0 012-2h14a2 2 0 012 2v10.5M2 19h20M8 10h8M8 13h5"/></svg></div><h3>目的に合わせたご提案</h3><p>載せたい内容や雰囲気を一緒に整理し、見る人に必要な情報が届きやすい構成を考えます。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="works">
+      <div class="container"><div class="section-head"><div><div class="section-kicker">SELECTED WORKS</div><h2>制作サンプル</h2></div><p class="section-intro">雰囲気や業種の異なる3つのWebサイトを制作しました。実際のデザインは各リンクからご覧いただけます。</p></div>
+        <div class="works-grid">
+          <article class="work-card"><div class="work-art art-cafe" aria-hidden="true"><div class="mini-site"><div class="mini-bar">mori café<span>MENU &nbsp; ABOUT &nbsp; ACCESS</span></div><div class="mini-hero"><b>mori café</b><span>A QUIET MOMENT, A GOOD COFFEE.</span></div><div class="mini-bottom"><i></i><i></i><i></i></div></div></div><div class="work-meta"><span class="work-type">CAFÉ WEBSITE</span><h3>mori-cafe</h3><p>温かみのある色合いで、ゆっくり過ごしたくなるカフェの雰囲気を表現したサンプルサイト。</p><div class="work-footer"><small>自主制作 · デモサイト</small><a href="https://ha-to8810.github.io/mori-cafe/" target="_blank" rel="noopener noreferrer">サイトを見る ↗</a></div></div></article>
+          <article class="work-card"><div class="work-art art-salon" aria-hidden="true"><div class="mini-site"><div class="mini-bar">nagi salon<span>STYLE &nbsp; MENU &nbsp; RESERVE</span></div><div class="mini-hero"><b>nagi salon</b><span>BEAUTY IN YOUR NATURAL WAY.</span></div><div class="mini-bottom"><i></i><i></i><i></i></div></div></div><div class="work-meta"><span class="work-type">HAIR SALON WEBSITE</span><h3>nagi-salon</h3><p>落ち着いた柔らかい色と余白を大切にした、美容室向けのサンプルサイト。</p><div class="work-footer"><small>自主制作 · デモサイト</small><a href="https://ha-to8810.github.io/nagi-salon/" target="_blank" rel="noopener noreferrer">サイトを見る ↗</a></div></div></article>
+          <article class="work-card"><div class="work-art art-school" aria-hidden="true"><div class="mini-site"><div class="mini-bar">まなびのアトリエ<span>COURSE &nbsp; NEWS &nbsp; FAQ</span></div><div class="mini-hero"><b>まなびのアトリエ</b><span>一人ひとりの「わかった！」を育む。</span></div><div class="mini-bottom"><i></i><i></i><i></i></div></div></div><div class="work-meta"><span class="work-type">EDUCATION WEBSITE</span><h3>manabi-atelier</h3><p>情報の探しやすさと親しみやすさを意識した、学習塾向けのサンプルサイト。</p><div class="work-footer"><small>自主制作 · デモサイト</small><a href="https://ha-to8810.github.io/manabi-atelier/" target="_blank" rel="noopener noreferrer">サイトを見る ↗</a></div></div></article>
+        </div>
+        <p style="font-size:11px;color:var(--muted);margin:20px 0 0">※上記3点は制作スキルを紹介するための自主制作サンプルで、実際のお客様からの受注案件ではありません。</p>
+      </div>
+    </section>
+    <section class="section section-soft" id="about"><div class="container about-layout"><div class="about-emblem" role="img" aria-label="Hayato Web DesignのHWモノグラムロゴ"><strong>HW</strong></div><div class="about-text"><div class="section-kicker">ABOUT ME</div><h2>一つひとつの想いに、<br>丁寧に寄り添いたい。</h2><p>はじめまして。Hayato Web Designです。</p><p>Webサイトは、ただ情報を並べるものではなく、お店やサービスの魅力を伝える大切な場所だと考えています。</p><p>デザインの美しさと使いやすさの両方を大切にしながら、ご希望をしっかり伺い、一緒に形にしていきます。ホームページを作るのが初めての方も、安心してご相談ください。</p><div class="about-points"><span class="pill">伝わるデザイン</span><span class="pill">丁寧なやりとり</span><span class="pill">オンライン全国対応</span></div></div></div></section>
+    <section class="section section-white" id="flow"><div class="container"><div class="section-head"><div><div class="section-kicker">HOW IT WORKS</div><h2>制作の流れ</h2></div><p class="section-intro">まずは「こんなサイトにしたい」というイメージから。内容や費用は、制作を始める前にご相談しながら決めていきます。</p></div><div class="flow-grid"><div class="flow-step"><div class="step-number">01</div><h3>お問い合わせ</h3><p>作りたいホームページの内容や、お困りごとをお聞かせください。</p></div><div class="flow-step"><div class="step-number">02</div><h3>ヒアリング・お見積もり</h3><p>必要なページやデザインの方向性を整理して、お見積もりをご案内します。</p></div><div class="flow-step"><div class="step-number">03</div><h3>デザイン・制作</h3><p>ご相談した内容をもとに制作し、途中でイメージを確認していただきます。</p></div><div class="flow-step"><div class="step-number">04</div><h3>確認・公開</h3><p>最終確認と必要な修正のあと、公開方法をご相談してお渡しします。</p></div></div><div class="pricing-banner"><div><div class="section-kicker" style="color:#d3b696;margin:0">PRICING</div><h3>制作料金は「要相談」。内容に応じてお見積もり。</h3><p>ページ数や必要な機能などを伺ったうえで、ご提案します。まずはご希望をお聞かせください。</p></div><a href="#contact" class="btn">お見積もりについて相談する <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="section" id="contact"><div class="container contact-layout"><div class="contact-copy"><div class="section-kicker">CONTACT</div><h2>あなたの想いを、<br>聞かせてください。</h2><p>「ホームページがほしいけど何から始めたらいいかわからない」そんな段階でも大丈夫です。業種を問わず、全国からのご相談に対応します。</p><div class="contact-capsule">✦ 全国からのご相談を受付中</div></div><form class="contact-form" id="inquiry-form" action="https://formspree.io/f/mkjreebb" method="POST" novalidate><div class="form-head"><h3>お問い合わせフォーム</h3><p>お仕事のご相談・お見積もりはこちらから。</p></div><div class="form-grid"><div class="field"><label for="contact-name">お名前 <span>必須</span></label><input id="contact-name" name="name" autocomplete="name" placeholder="山田 太郎" required></div><div class="field"><label for="contact-email">メールアドレス <span>必須</span></label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="example@gmail.com" required></div><div class="field full"><label for="contact-type">お問い合わせの種類</label><select id="contact-type" name="type"><option value="ホームページ制作の相談">ホームページ制作の相談</option><option value="お見積もりの相談">お見積もりの相談</option><option value="その他">その他</option></select></div><div class="field full"><label for="contact-message">ご相談内容 <span>必須</span></label><textarea id="contact-message" name="message" placeholder="作りたいホームページのイメージや、掲載したい内容などをお聞かせください。" required></textarea></div></div><label class="form-check"><input type="checkbox" id="contact-consent" required><span>入力した情報をお問い合わせへの対応に使用することに同意します。</span></label><button class="submit-button" type="submit">内容を送信する →</button><p class="form-status" role="status" aria-live="polite" id="form-status"></p><p class="form-notice">送信された内容は、お問い合わせへの対応にのみ使用します。</p></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><div class="footer-brand">Hayato Web Design<span>想いをカタチにする、上品で伝わるWebデザイン。</span></div><nav class="footer-nav" aria-label="フッターメニュー"><a href="#services">サービス</a><a href="#works">制作サンプル</a><a href="#about">私について</a><a href="#flow">制作の流れ</a><a href="#contact">お問い合わせ</a></nav></div><div class="footer-bottom"><span>© <span id="copyright-year">2026</span> Hayato Web Design. All Rights Reserved.</span><a class="back-to-top" href="#top">PAGE TOP ↑</a></div></div></footer>
+  <script>
+    (function(){
+      'use strict';
+      const toggle=document.querySelector('.menu-toggle');
+      const nav=document.querySelector('.nav');
+      if(toggle&&nav){toggle.addEventListener('click',function(){const isOpen=nav.dataset.open==='true';nav.dataset.open=String(!isOpen);toggle.setAttribute('aria-expanded',String(!isOpen));toggle.setAttribute('aria-label',isOpen?'メニューを開く':'メニューを閉じる')});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',function(){nav.dataset.open='false';toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','メニューを開く')}));}
+      document.querySelector('#copyright-year').textContent=String(new Date().getFullYear());
+      // Formspree のお問い合わせフォームへ送信します。
+      // 受信先Gmailの認証を済ませ、公開後にテスト送信してください。
+      const FORM_ENDPOINT='https://formspree.io/f/mkjreebb';
+      const form=document.querySelector('#inquiry-form');
+      const submit=form.querySelector('button[type="submit"]');
+      const status=document.querySelector('#form-status');
+      if(FORM_ENDPOINT){submit.disabled=false;submit.textContent='内容を送信する →';document.querySelector('.contact-capsule').textContent='✦ 全国からのご相談を受付中';document.querySelector('.form-notice').textContent='送信された内容は、お問い合わせへの対応にのみ使用します。';}
+      form.addEventListener('submit',async function(event){event.preventDefault();if(!FORM_ENDPOINT){status.textContent='送信機能はまだ準備中です。';return;}if(!form.reportValidity())return;submit.disabled=true;submit.textContent='送信中…';status.textContent='';try{const data=new FormData(form);const response=await fetch(FORM_ENDPOINT,{method:'POST',body:data,headers:{'Accept':'application/json'}});if(response.ok){form.reset();status.textContent='お問い合わせを送信しました。ありがとうございます。'}else{status.textContent='送信できませんでした。時間をおいて再度お試しください。'}}catch(error){status.textContent='通信エラーが発生しました。ネットワークをご確認ください。'}finally{submit.disabled=false;submit.textContent='内容を送信する →';}});
+    })();
+  </script>
+</body>
+</html>
